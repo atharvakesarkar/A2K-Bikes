@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>{%PRODUCTNAME%} | Athuu Bikesss</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">athuu bikesss</div>
+      <nav class="nav-links">
+        <a href="/">All Bikes</a>
+      </nav>
+    </header>
+
+    <div class="container">
+      <div
+        style="
+          display: flex;
+          gap: 4rem;
+          background: white;
+          padding: 3rem;
+          border: 1px solid #eee;
+          align-items: center;
+        "
+      >
+        <div
+          style="
+            flex: 1;
+            text-align: center;
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+          "
+        >
+          <img
+            src="{%IMAGE%}"
+            alt="{%PRODUCTNAME%}"
+            style="width: 100%; height: auto; object-fit: contain"
+          />
+        </div>
+
+        <div style="flex: 1">
+          <span
+            class="bike-category"
+            style="
+              color: var(--accent-red);
+              font-weight: bold;
+              text-transform: uppercase;
+            "
+            >{%CATEGORY%}</span
+          >
+          <h1
+            style="
+              font-size: 3rem;
+              margin: 0.5rem 0;
+              font-family: &quot;Orbitron&quot;, sans-serif;
+            "
+          >
+            {%PRODUCTNAME%}
+          </h1>
+          <p
+            style="
+              color: #666;
+              font-size: 1.1rem;
+              margin-bottom: 2rem;
+              line-height: 1.6;
+            "
+          >
+            {%DESCRIPTION%}
+          </p>
+          <div style="font-size: 2.5rem; font-weight: 800; margin-bottom: 2rem">
+            ₹{%PRICE%}
+          </div>
+          <button
+            class="btn-hero"
+            style="border: none; cursor: pointer; width: 100%"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

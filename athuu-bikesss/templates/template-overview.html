@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A2K Bikes</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;900&family=Inter:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">A2K Bikes</div>
+      <nav class="nav-links">
+        <a href="/">All Bikes</a>
+        <a href="/category?type=Commuter">Commuter</a>
+        <a href="/category?type=Touring">Touring</a>
+        <a href="/category?type=Sports">Sports</a>
+        <a href="/category?type=Adventure">Adventure</a>
+        <a href="/category?type=Offroad">Offroad</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-overlay">
+        <div class="hero-content">
+          <h1 class="hero-main-title">Blitz Mode: Pure Adrenaline Injection</h1>
+          <p class="hero-subtitle">
+            Experience the pinnacle of engineering and raw power.
+          </p>
+          <a href="#shop" class="btn-hero">Explore Collection</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container" id="shop">
+      <h2 class="section-title">Select Your Beast</h2>
+      <div class="cards-container">{%PRODUCT_CARDS%}</div>
+    </div>
+
+    <footer class="footer">
+      <p>Made my Atharva kesarkar</p>
+    </footer>
+  </body>
+</html>

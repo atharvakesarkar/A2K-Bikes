@@ -1,0 +1,269 @@
+/* === MINIMALIST PROFESSIONAL THEME === */
+:root {
+  --primary-black: #111111;
+  --accent-red: #ff3e3e;
+  --bg-light: #ffffff;
+  --card-bg: #ffffff;
+  --gray-100: #f8f9fa;
+  --gray-200: #e9ecef;
+  --text-muted: #6c757d;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--gray-100);
+  color: var(--primary-black);
+  line-height: 1.5;
+  overflow-x: hidden; /* Prevents horizontal scrolling on mobile */
+}
+
+/* === NAVIGATION BAR FIX === */
+.navbar {
+  position: fixed; /* Always stays at the top */
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1.2rem 5%;
+  display: flex;
+  justify-content: space-between; /* Pushes Logo to left, Links to right */
+  align-items: center;
+  z-index: 3000;
+  background: rgba(0, 0, 0, 0.85); /* Semi-transparent black */
+  backdrop-filter: blur(10px); /* Glass effect */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.logo {
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.4rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #ffffff;
+  flex-shrink: 0; /* Prevents logo from squishing */
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.nav-links a {
+  font-family: "Orbitron", sans-serif;
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  white-space: nowrap; /* Keeps links on one line */
+}
+
+.nav-links a:hover {
+  color: var(--accent-red);
+}
+
+/* High-impact red underline for the selected category */
+.nav-links a.active {
+  color: var(--accent-red) !important;
+  border-bottom: 2px solid var(--accent-red);
+  padding-bottom: 5px;
+}
+
+/* === FULL SCREEN HERO SECTION === */
+.hero {
+  height: 100vh;
+  width: 100%;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://images.unsplash.com/photo-1506424482693-1f123321fa53?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cmlkZXJ8ZW58MHx8MHx8fDA%3D");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-top: 80px; /* Space for the fixed navbar */
+}
+
+.hero-main-title {
+  font-family: "Orbitron", sans-serif;
+  font-size: clamp(2rem, 7vw, 5rem);
+  color: white;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  letter-spacing: 3px;
+  padding: 0 10px;
+}
+
+.hero-subtitle {
+  color: #eeeeee;
+  font-size: clamp(0.9rem, 2vw, 1.2rem);
+  margin-bottom: 2.5rem;
+  padding: 0 20px;
+}
+
+.btn-hero {
+  padding: 1rem 2.5rem;
+  background: var(--accent-red);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: 0.3s;
+  border-radius: 4px;
+}
+
+.btn-hero:hover {
+  background: white;
+  color: black;
+}
+
+/* === PRODUCT SECTION === */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 5rem 5%;
+}
+
+.section-title {
+  font-family: "Orbitron", sans-serif;
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 3.5rem;
+  text-transform: uppercase;
+}
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2.5rem;
+}
+
+/* === PRODUCT CARD === */
+.bike-card {
+  background: var(--card-bg);
+  border: 1px solid var(--gray-200);
+  transition: all 0.4s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.bike-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--accent-red);
+}
+
+.bike-image {
+  height: 220px;
+  padding: 20px;
+  background: #fff;
+}
+
+.card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.bike-info {
+  padding: 1.5rem;
+}
+
+.bike-name {
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.bike-category {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.bike-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.5rem;
+}
+
+.bike-price {
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.btn-details {
+  background: var(--primary-black);
+  color: white;
+  padding: 0.6rem 1.2rem;
+  text-decoration: none;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* === MOBILE & TABLET FIXES === */
+@media (max-width: 900px) {
+  .navbar {
+    padding: 1rem 3%;
+  }
+  .nav-links {
+    gap: 0.8rem;
+  }
+  .nav-links a {
+    font-size: 0.6rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column; /* Stack logo and links on small phones */
+    gap: 0.8rem;
+    padding: 1rem;
+  }
+
+  .nav-links {
+    gap: 0.5rem;
+    flex-wrap: wrap; /* Allows links to wrap if there are too many */
+    justify-content: center;
+  }
+
+  .container {
+    padding: 3rem 5%;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+}
+
+.footer {
+  padding: 4rem 0;
+  text-align: center;
+  background: white;
+  border-top: 1px solid var(--gray-200);
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}

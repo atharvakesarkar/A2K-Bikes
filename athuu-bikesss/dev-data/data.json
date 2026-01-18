@@ -1,0 +1,406 @@
+[
+  {
+    "id": 0,
+    "productName": "Hero Xpulse 210",
+    "category": "Adventure",
+    "price": "199760.0",
+    "image": "https://imgd.aeplcdn.com/476x268/n/cw/ec/158546/xpulse-210-right-side-view-6.png?isig=0",
+    "description": "The perfect entry-level ADV for mountain trails."
+  },
+  {
+    "id": 1,
+    "productName": "RE Himalayan 450",
+    "category": "Adventure",
+    "price": "308720.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/cw/ec/110431/himalayan-right-side-view-7.png?isig=0",
+    "description": "Purpose-built for the toughest mountain passes."
+  },
+  {
+    "id": 2,
+    "productName": "KTM 390 Adventure",
+    "category": "Adventure",
+    "price": "590200.0",
+    "image": "https://imgd.aeplcdn.com/664x374/n/cw/ec/1/versions/ktm-390-adventure-2025-standard1738767911552.jpg?v=1738767911740&q=80",
+    "description": "Pocket rocket adventure bike with class-leading tech."
+  },
+  {
+    "id": 3,
+    "productName": "BMW G 310 GS",
+    "category": "Adventure",
+    "price": "590200.0",
+    "image": "https://bike.zigcdn.com/processedimages/bmw/g-310-gs/source/g-310-gs675006dc51ebf.jpg?tr=w-270&h-180",
+    "description": "The baby GS that brings premium touring to the masses."
+  },
+  {
+    "id": 4,
+    "productName": "Honda NX500",
+    "category": "Adventure",
+    "price": "653760.0",
+    "image": "https://cdn.prod.website-files.com/619e376b8bd48359093e2b50/666aba72938595899692f750_NX500-hero-image.webp",
+    "description": "Refined parallel-twin reliability for long highway stretches."
+  },
+  {
+    "id": 5,
+    "productName": "Suzuki V-Strom 800",
+    "category": "Adventure",
+    "price": "953400.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/jcsfcgb_1838934.jpg",
+    "description": "Rugged, versatile, and ready for any terrain."
+  },
+  {
+    "id": 6,
+    "productName": "Triumph Tiger 900",
+    "category": "Adventure",
+    "price": "1362000.0",
+    "image": "https://imgd.aeplcdn.com/1056x594/n/bw/models/colors/triumph-select-model-carnival-red--sapphire-black-1713266631342.png?q=80",
+    "description": "The gold standard for middleweight adventure motorcycles."
+  },
+  {
+    "id": 7,
+    "productName": "Honda Africa Twin",
+    "category": "Adventure",
+    "price": "1543600.0",
+    "image": "https://imgd.aeplcdn.com/476x268/bw/models/honda-africa-twin-crf1100l-standard20191015111721.jpg",
+    "description": "Legendary Dakar-winning DNA for modern explorers."
+  },
+  {
+    "id": 8,
+    "productName": "BMW R 1300 GS",
+    "category": "Adventure",
+    "price": "2088400.0",
+    "image": "https://superbikestore.in/cdn/shop/files/c2af2f6b-eb3c-4c4b-96c4-6e1d164e0cea.png?v=1732882547",
+    "description": "The definitive adventure king. Unstoppable performance."
+  },
+  {
+    "id": 9,
+    "productName": "Ducati Multistrada V4",
+    "category": "Adventure",
+    "price": "2360800.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/cw/ec/209915/multistrada-v4-right-side-view-2.png?isig=0",
+    "description": "The ultimate fusion of superbike power and ADV comfort."
+  },
+
+  {
+    "id": 10,
+    "productName": "RE Interceptor 650",
+    "category": "Touring",
+    "price": "345040.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/cw/ec/108885/super-meteor-750-right-side-view-6.png?isig=0",
+    "description": "Modern classic twin built for relaxed weekend rides."
+  },
+  {
+    "id": 11,
+    "productName": "Bajaj Dominar 400",
+    "category": "Touring",
+    "price": "254240.0",
+    "image": "https://imgd.aeplcdn.com/664x374/n/cw/ec/1/versions/--standard1751630908412.jpg?q=80",
+    "description": "The power cruiser that democratized long-distance touring."
+  },
+  {
+    "id": 12,
+    "productName": "RE Super Meteor 650",
+    "category": "Touring",
+    "price": "408600.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/cw/ec/108885/super-meteor-750-right-side-view-6.png?isig=0",
+    "description": "Low-slung comfort with a soul-stirring exhaust note."
+  },
+  {
+    "id": 13,
+    "productName": "Kawasaki Versys 650",
+    "category": "Touring",
+    "price": "771800.0",
+    "image": "https://www.carandbike.com/_next/image?url=https%3A%2F%2Fimages.carandbike.com%2Fbike-images%2Fgallery%2Fkawasaki%2Fversys-650%2Fexterior%2Fversys-650-kawasaki-front-green.jpg%3Fv%3D2024-07-25&w=1920&q=90",
+    "description": "The Swiss Army knife of motorcycles. Does everything well."
+  },
+  {
+    "id": 14,
+    "productName": "Triumph Tiger Sport 660",
+    "category": "Touring",
+    "price": "862600.0",
+    "image": "https://imgd.aeplcdn.com/664x374/n/bw/models/colors/triumph-select-model-graphite--sapphire-black-1633452854925.jpg?q=80",
+    "description": "Triple-cylinder excitement in a comfortable touring package."
+  },
+  {
+    "id": 15,
+    "productName": "Kawasaki Ninja 1000SX",
+    "category": "Touring",
+    "price": "1225800.0",
+    "image": "https://imgd.aeplcdn.com/1056x594/n/bw/models/colors/kawasaki-select-model-emerald-blazed-green-1676981109743.png?q=80",
+    "description": "Superbike speed with all-day ergonomic comfort."
+  },
+  {
+    "id": 16,
+    "productName": "Yamaha Tracer 9",
+    "category": "Touring",
+    "price": "1343840.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/cw/ec/97045/right-front-three-quarter0.jpeg",
+    "description": "An emotional triple-cylinder engine made for cross-country trips."
+  },
+  {
+    "id": 17,
+    "productName": "BMW S 1000 XR",
+    "category": "Touring",
+    "price": "1725200.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/cw/ec/177371/s-1000-xr-left-side-view-2.png?isig=0",
+    "description": "The 'tall' superbike. Sports performance for the long haul."
+  },
+  {
+    "id": 18,
+    "productName": "Honda Gold Wing",
+    "category": "Touring",
+    "price": "2633200.0",
+    "image": "https://cdn.bikedekho.com/processedimages/honda/honda-gold-wing/source/honda-gold-wing68a6fcd878391.jpg?imwidth=412&impolicy=resize",
+    "description": "The ultimate luxury sofa on two wheels. Unmatched comfort."
+  },
+  {
+    "id": 19,
+    "productName": "BMW K 1600 GTL",
+    "category": "Touring",
+    "price": "2905600.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/bw/models/colors/bmw-select-model-style-exclusive-gtl-1677043102513.png",
+    "description": "The silky smooth six-cylinder engine that eats miles for breakfast."
+  },
+
+  {
+    "id": 20,
+    "productName": "Kawasaki KLX 230",
+    "category": "Off-Road",
+    "price": "408600.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/4wrvvgb_1862992.jpg",
+    "description": "Lightweight dual-sport for dirt-track beginners."
+  },
+  {
+    "id": 21,
+    "productName": "Honda CRF 300L",
+    "category": "Off-Road",
+    "price": "526640.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/cw/ec/199293/crf300l-windscreen-adjusting-knob.jpeg?isig=0",
+    "description": "Reliable trail blazer that can handle the city and the dirt."
+  },
+  {
+    "id": 22,
+    "productName": "Suzuki DR-Z 400",
+    "category": "Off-Road",
+    "price": "644680.0",
+    "image": "https://www.bikes4sale.in/pictures/default/suzuki-dr-z400sm/suzuki-dr-z400sm-640.jpg",
+    "description": "The bulletproof legend of the dual-sport world."
+  },
+  {
+    "id": 23,
+    "productName": "KTM 350 EXC-F",
+    "category": "Off-Road",
+    "price": "1016960.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/aaqtj9b_1793571.jpg",
+    "description": "Competition-level enduro performance with a street-legal plate."
+  },
+  {
+    "id": 24,
+    "productName": "Husqvarna FE 450",
+    "category": "Off-Road",
+    "price": "1135000.0",
+    "image": "https://www.bikes4sale.in/pictures/default/husqvarna-fe-450/husqvarna-fe-450-640.jpg",
+    "description": "Premium components and Swedish engineering for trail mastery."
+  },
+  {
+    "id": 25,
+    "productName": "Yamaha YZ250",
+    "category": "Off-Road",
+    "price": "771800.0",
+    "image": "https://www.motowag.com/wp-content/uploads/2023/02/yamaha-yz250x.jpg",
+    "description": "The two-stroke king of the motocross track."
+  },
+  {
+    "id": 26,
+    "productName": "KTM 450 SX-F",
+    "category": "Off-Road",
+    "price": "980640.0",
+    "image": "https://imgd.aeplcdn.com/664x374/n/cw/ec/1/versions/ktm-450-sx-f-standard1731931256614.jpg?q=80",
+    "description": "Built for one thing: Winning motocross races."
+  },
+  {
+    "id": 27,
+    "productName": "Kawasaki KX 450",
+    "category": "Off-Road",
+    "price": "889840.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/cw/ec/102877/kx450-right-side-view-2.png?isig=0",
+    "description": "Pure aggression and lightweight handling for dirt enthusiasts."
+  },
+  {
+    "id": 28,
+    "productName": "Yamaha YZ450F",
+    "category": "Off-Road",
+    "price": "953400.0",
+    "image": "https://www.motowag.com/wp-content/uploads/2022/06/yamaha-yz450f.jpg",
+    "description": "Power and technology dialed in for the dirt championship."
+  },
+  {
+    "id": 29,
+    "productName": "Honda CRF 450R",
+    "category": "Off-Road",
+    "price": "926160.0",
+    "image": "https://ic4.maxabout.us/tr:w-654/autos/tw_india//H/2020/5/honda-crf450r.jpg",
+    "description": "Honda's flagship motocrosser with relentless torque."
+  },
+
+  {
+    "id": 30,
+    "productName": "Hero Splendor+",
+    "category": "Commuter",
+    "price": "81720.0",
+    "image": "https://www.heromotocorp.com/content/dam/hero-aem-website/brand/hero-homepage/bike/motorcycles/splendorplus_xtec_2.0.png",
+    "description": "The most trusted name in mileage and reliability."
+  },
+  {
+    "id": 31,
+    "productName": "Honda Shine 125",
+    "category": "Commuter",
+    "price": "99880.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/cw/ec/45481/shine-right-side-view-10.jpeg?isig=0",
+    "description": "Smooth, silent, and incredibly fuel-efficient for work."
+  },
+  {
+    "id": 32,
+    "productName": "TVS Apache RTR 160",
+    "category": "Commuter",
+    "price": "136200.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/bw/models/colors/tvs-select-model-racing-red-1697702431812.png",
+    "description": "The sporty side of the daily commute."
+  },
+  {
+    "id": 33,
+    "productName": "Bajaj Pulsar 150",
+    "category": "Commuter",
+    "price": "127120.0",
+    "image": "https://imgd.aeplcdn.com/664x374/n/8c7ckeb_1766805.jpg?q=80",
+    "description": "The original 'definitive' male commuter bike."
+  },
+  {
+    "id": 34,
+    "productName": "Yamaha FZ-S V4",
+    "category": "Commuter",
+    "price": "145280.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/bw/models/colors/yamaha-select-model-matte-black-1704795170909.png",
+    "description": "Lord of the Streets. Muscular looks and great handling."
+  },
+  {
+    "id": 35,
+    "productName": "Suzuki Gixxer 155",
+    "category": "Commuter",
+    "price": "154360.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/bw/models/colors/suzuki-select-model-pearl-mira-red-1671516588630.png",
+    "description": "Refined Japanese engineering for the city streets."
+  },
+  {
+    "id": 36,
+    "productName": "Hero Xtreme 160R",
+    "category": "Commuter",
+    "price": "140740.0",
+    "image": "https://imgd.aeplcdn.com/1056x594/n/0gc9aib_1891083.png?q=80",
+    "description": "Agile, lightweight, and sharp. Built for city flicking."
+  },
+  {
+    "id": 37,
+    "productName": "Bajaj Platina 110",
+    "category": "Commuter",
+    "price": "77180.0",
+    "image": "https://imgd.aeplcdn.com/664x374/n/bw/models/colors/bajaj-select-model-ebony-black-red-drum-1671529665614.png?q=80",
+    "description": "Ultimate comfort with the 'Shock Absorber' technology."
+  },
+  {
+    "id": 38,
+    "productName": "TVS Raider 125",
+    "category": "Commuter",
+    "price": "108960.0",
+    "image": "https://imgd.aeplcdn.com/1056x594/n/9cn00ib_1890017.png?q=80",
+    "description": "The tech-savvy 125cc bike for the Gen-Z commuter."
+  },
+  {
+    "id": 39,
+    "productName": "Honda SP 125",
+    "category": "Commuter",
+    "price": "104420.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/cw/ec/43482/sp-125-right-side-view-12.png?isig=0",
+    "description": "Premium look with the reliability of a Honda engine."
+  },
+
+  {
+    "id": 40,
+    "productName": "Yamaha R15M",
+    "category": "Sports",
+    "price": "208840.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/11u3ehb_1868367.jpg",
+    "description": "The baby R1. Perfect for learning how to drag knees."
+  },
+  {
+    "id": 41,
+    "productName": "KTM RC 390",
+    "category": "Sports",
+    "price": "354120.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/cw/ec/125091/rc-390-right-front-three-quarter-5.png?isig=0",
+    "description": "A track-focused weapon with razor-sharp handling."
+  },
+  {
+    "id": 42,
+    "productName": "Kawasaki Ninja 400",
+    "category": "Sports",
+    "price": "562960.0",
+    "image": "https://imgd.aeplcdn.com/476x268/n/cw/ec/124863/ninja-400-right-front-three-quarter.gif?isig=0",
+    "description": "The best beginner-friendly sportbike in the world."
+  },
+  {
+    "id": 43,
+    "productName": "Aprilia RS 660",
+    "category": "Sports",
+    "price": "1135000.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/bw/models/colors/aprilia-select-model-racing-black-1713330933341.png",
+    "description": "Italian exotic style with usable middleweight power."
+  },
+  {
+    "id": 44,
+    "productName": "Kawasaki ZX-6R",
+    "category": "Sports",
+    "price": "1071440.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/cw/ec/1/versions/--standard1756723782205.jpg",
+    "description": "The screaming 636cc inline-four supersport icon."
+  },
+  {
+    "id": 45,
+    "productName": "Yamaha R1",
+    "category": "Sports",
+    "price": "1725200.0",
+    "image": "https://imgd.aeplcdn.com/1056x594/n/bw/models/colors/yamaha-yzf-r1-2018-yamaha-blue-1512471347630.jpg?20190103151915&q=80",
+    "description": "The crossplane crank legend. Sounds like a beast."
+  },
+  {
+    "id": 46,
+    "productName": "BMW S 1000 RR",
+    "category": "Sports",
+    "price": "2043000.0",
+    "image": "https://imgd.aeplcdn.com/664x374/n/p2k50fb_1809703.jpg?q=80",
+    "description": "Precision German engineering for the fastest track times."
+  },
+  {
+    "id": 47,
+    "productName": "Ducati Panigale V4",
+    "category": "Sports",
+    "price": "2587800.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/cw/ec/196815/panigale-v4-right-side-view-3.png?isig=0",
+    "description": "The masterpiece of the sportbike world. Pure adrenaline."
+  },
+  {
+    "id": 48,
+    "productName": "Suzuki GSX-R 1000R",
+    "category": "Sports",
+    "price": "1679800.0",
+    "image": "https://imgd.aeplcdn.com/1280x720/bw/ec/29684/Suzuki-GSXR1000-Side-100066.jpg?v=201711021421",
+    "description": "The King of Liter bikes. Reliability meets raw speed."
+  },
+  {
+    "id": 49,
+    "productName": "Kawasaki Ninja ZX-10R",
+    "category": "Sports",
+    "price": "1770600.0",
+    "image": "https://imgd.aeplcdn.com/664x374/n/cw/ec/1/versions/--standard1757579629039.jpg?q=80",
+    "description": "Six-time World Superbike champion. Built for victory."
+  }
+]
